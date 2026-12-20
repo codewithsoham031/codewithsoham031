@@ -53,7 +53,7 @@ Coming Soon!
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn URL
+- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/soham-todkar-b46a5b3b5)
 - Portfolio: Coming Soon
 - GitHub: https://github.com/codewithsoham031
 
