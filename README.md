@@ -1,6 +1,6 @@
-# Hi there, I'm Soham 👋
+# Hi, I'm Soham 👋
 
-### Aspiring Software Developer | Computer Engineering Student
+### Aspiring Full Stack Developer | Computer Engineering Student
 
 Welcome to my GitHub profile!
 
@@ -53,7 +53,7 @@ Coming Soon!
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/soham-todkar-b46a5b3b5)
+- LinkedIn: (https://www.linkedin.com/in/soham-todkar-b46a5b3b5)
 - Portfolio: Coming Soon
 - GitHub: https://github.com/codewithsoham031
 
